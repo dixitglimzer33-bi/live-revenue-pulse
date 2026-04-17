@@ -1,0 +1,102 @@
+OrderID,Date,City,Product,Category,Quantity,UnitPrice,TotalPrice,CustomerType,PaymentMode
+1,2026-04-17 11:26:00,Bangalore,Smartphone,Electronics,2,38984,77968,Returning,Cash
+2,2026-04-17 11:26:30,Chennai,Backpack,Fashion,1,2119,2119,Returning,Cash
+3,2026-04-17 11:27:00,Mumbai,Shoes,Fashion,1,5498,5498,New,Cash
+4,2026-04-17 11:27:30,Delhi,Laptop,Electronics,2,77077,154154,Returning,Credit Card
+5,2026-04-17 11:28:00,Chennai,Shoes,Fashion,3,6154,18462,Returning,Debit Card
+6,2026-04-17 11:28:30,Hyderabad,Backpack,Fashion,2,2038,4076,Returning,UPI
+7,2026-04-17 11:29:00,Delhi,Laptop,Electronics,2,47171,94342,New,Debit Card
+8,2026-04-17 11:29:30,Chennai,Shoes,Fashion,2,6133,12266,Returning,Debit Card
+9,2026-04-17 11:30:00,Hyderabad,Laptop,Electronics,2,66385,132770,New,Credit Card
+10,2026-04-17 11:30:30,Hyderabad,Headphones,Electronics,2,3831,7662,New,Cash
+11,2026-04-17 11:31:01,Chennai,Backpack,Fashion,3,1334,4002,New,Credit Card
+12,2026-04-17 11:31:31,Mumbai,Headphones,Electronics,1,6632,6632,Returning,Cash
+13,2026-04-17 11:32:01,Delhi,Smartphone,Electronics,3,15787,47361,New,Cash
+14,2026-04-17 11:32:31,Hyderabad,Backpack,Fashion,2,867,1734,Returning,Credit Card
+15,2026-04-17 11:33:01,Delhi,Laptop,Electronics,2,72498,144996,New,Credit Card
+16,2026-04-17 11:33:31,Hyderabad,Shoes,Fashion,1,2580,2580,New,Debit Card
+17,2026-04-17 11:34:01,Mumbai,Shoes,Fashion,3,4343,13029,Returning,UPI
+18,2026-04-17 11:34:31,Mumbai,Laptop,Electronics,2,67746,135492,Returning,UPI
+19,2026-04-17 11:35:01,Mumbai,Backpack,Fashion,2,2310,4620,Returning,Cash
+20,2026-04-17 11:35:31,Bangalore,Headphones,Electronics,1,5220,5220,New,UPI
+21,2026-04-17 11:36:01,Mumbai,Backpack,Fashion,1,1423,1423,New,Credit Card
+22,2026-04-17 11:36:31,Delhi,Laptop,Electronics,3,47818,143454,Returning,Credit Card
+23,2026-04-17 11:37:01,Mumbai,Smartphone,Electronics,2,37090,74180,New,Debit Card
+24,2026-04-17 11:37:31,Chennai,Shoes,Fashion,3,6733,20199,New,UPI
+25,2026-04-17 11:38:01,Delhi,Smartphone,Electronics,3,23432,70296,New,UPI
+26,2026-04-17 11:38:31,Hyderabad,Headphones,Electronics,2,4940,9880,Returning,Cash
+27,2026-04-17 11:39:01,Hyderabad,Smartphone,Electronics,1,34866,34866,Returning,UPI
+28,2026-04-17 11:39:31,Mumbai,Headphones,Electronics,3,5590,16770,New,Credit Card
+29,2026-04-17 11:40:01,Chennai,Laptop,Electronics,1,56264,56264,New,Debit Card
+30,2026-04-17 11:40:31,Bangalore,Smartphone,Electronics,3,44366,133098,New,Debit Card
+31,2026-04-17 11:41:01,Delhi,Shoes,Fashion,2,5088,10176,New,Credit Card
+32,2026-04-17 11:41:31,Mumbai,Laptop,Electronics,3,55878,167634,Returning,Credit Card
+33,2026-04-17 11:42:01,Bangalore,Backpack,Fashion,2,3623,7246,Returning,Cash
+34,2026-04-17 11:42:31,Chennai,Laptop,Electronics,1,81100,81100,New,UPI
+35,2026-04-17 11:43:01,Chennai,Headphones,Electronics,1,1950,1950,Returning,UPI
+36,2026-04-17 11:43:31,Mumbai,Smartphone,Electronics,2,49585,99170,New,UPI
+37,2026-04-17 11:44:01,Chennai,Backpack,Fashion,3,3817,11451,Returning,Credit Card
+38,2026-04-17 11:44:31,Chennai,Shoes,Fashion,1,3928,3928,Returning,UPI
+39,2026-04-17 11:45:01,Delhi,Smartphone,Electronics,3,15153,45459,Returning,Debit Card
+40,2026-04-17 11:45:31,Mumbai,Smartphone,Electronics,2,10641,21282,New,Cash
+41,2026-04-17 11:46:01,Chennai,Smartphone,Electronics,2,41151,82302,New,UPI
+42,2026-04-17 11:46:31,Hyderabad,Smartphone,Electronics,1,59036,59036,New,Cash
+43,2026-04-17 11:47:01,Delhi,Shoes,Fashion,1,3532,3532,Returning,Debit Card
+44,2026-04-17 11:47:31,Mumbai,Smartphone,Electronics,2,16611,33222,New,UPI
+45,2026-04-17 11:48:01,Delhi,Laptop,Electronics,1,70516,70516,New,Cash
+46,2026-04-17 11:48:31,Chennai,Headphones,Electronics,1,4148,4148,New,Credit Card
+47,2026-04-17 11:49:01,Chennai,Shoes,Fashion,3,2194,6582,New,Debit Card
+48,2026-04-17 11:49:31,Delhi,Backpack,Fashion,3,2865,8595,New,Debit Card
+49,2026-04-17 11:50:01,Hyderabad,Laptop,Electronics,3,49244,147732,New,Debit Card
+50,2026-04-17 11:50:31,Bangalore,Backpack,Fashion,2,1663,3326,New,Credit Card
+51,2026-04-17 11:51:01,Delhi,Headphones,Electronics,1,2902,2902,New,Debit Card
+52,2026-04-17 11:51:31,Bangalore,Headphones,Electronics,3,5521,16563,Returning,Credit Card
+53,2026-04-17 11:52:01,Mumbai,Smartphone,Electronics,1,36439,36439,New,Debit Card
+54,2026-04-17 11:52:31,Bangalore,Shoes,Fashion,1,1721,1721,New,Cash
+55,2026-04-17 11:53:01,Chennai,Shoes,Fashion,3,1631,4893,New,Cash
+56,2026-04-17 11:53:31,Delhi,Laptop,Electronics,1,42595,42595,Returning,UPI
+57,2026-04-17 11:54:01,Delhi,Shoes,Fashion,2,5651,11302,Returning,Cash
+58,2026-04-17 11:54:31,Chennai,Headphones,Electronics,2,5465,10930,Returning,UPI
+59,2026-04-17 11:55:01,Mumbai,Backpack,Fashion,1,2159,2159,Returning,Credit Card
+60,2026-04-17 11:55:32,Hyderabad,Shoes,Fashion,1,4952,4952,Returning,Debit Card
+61,2026-04-17 11:56:02,Mumbai,Headphones,Electronics,1,7335,7335,Returning,Debit Card
+62,2026-04-17 11:56:32,Hyderabad,Headphones,Electronics,3,5960,17880,New,Credit Card
+63,2026-04-17 11:57:02,Hyderabad,Headphones,Electronics,3,5328,15984,Returning,Debit Card
+64,2026-04-17 11:57:32,Delhi,Headphones,Electronics,3,5389,16167,Returning,Credit Card
+65,2026-04-17 11:58:02,Delhi,Laptop,Electronics,1,51317,51317,Returning,Debit Card
+66,2026-04-17 11:58:32,Chennai,Backpack,Fashion,1,2819,2819,New,Credit Card
+67,2026-04-17 11:59:02,Mumbai,Smartphone,Electronics,3,17305,51915,New,Cash
+68,2026-04-17 11:59:32,Chennai,Smartphone,Electronics,3,14161,42483,Returning,Cash
+69,2026-04-17 12:00:02,Bangalore,Laptop,Electronics,3,46358,139074,New,Cash
+70,2026-04-17 12:00:32,Chennai,Smartphone,Electronics,1,40261,40261,Returning,Cash
+71,2026-04-17 12:01:02,Chennai,Shoes,Fashion,3,3180,9540,New,UPI
+72,2026-04-17 12:01:32,Chennai,Headphones,Electronics,1,6522,6522,Returning,UPI
+73,2026-04-17 12:02:02,Hyderabad,Smartphone,Electronics,3,16246,48738,Returning,Debit Card
+74,2026-04-17 12:02:32,Hyderabad,Headphones,Electronics,2,2385,4770,Returning,UPI
+75,2026-04-17 12:03:02,Chennai,Smartphone,Electronics,3,36160,108480,Returning,Cash
+76,2026-04-17 12:03:32,Chennai,Backpack,Fashion,1,3583,3583,New,Cash
+77,2026-04-17 12:04:02,Hyderabad,Shoes,Fashion,2,2610,5220,New,Credit Card
+78,2026-04-17 12:04:32,Delhi,Shoes,Fashion,1,4665,4665,New,UPI
+79,2026-04-17 12:05:02,Bangalore,Backpack,Fashion,1,3897,3897,New,Credit Card
+80,2026-04-17 12:05:32,Bangalore,Backpack,Fashion,1,3461,3461,New,Debit Card
+81,2026-04-17 12:06:02,Delhi,Smartphone,Electronics,3,55689,167067,New,Debit Card
+82,2026-04-17 12:06:32,Delhi,Laptop,Electronics,2,68581,137162,Returning,Credit Card
+83,2026-04-17 12:07:02,Delhi,Smartphone,Electronics,3,21931,65793,New,UPI
+84,2026-04-17 12:07:32,Bangalore,Laptop,Electronics,1,46347,46347,Returning,Cash
+85,2026-04-17 12:08:02,Hyderabad,Smartphone,Electronics,1,40933,40933,New,Debit Card
+86,2026-04-17 12:08:32,Bangalore,Headphones,Electronics,2,2010,4020,New,Debit Card
+87,2026-04-17 12:09:02,Delhi,Laptop,Electronics,3,51668,155004,Returning,Debit Card
+88,2026-04-17 12:09:32,Bangalore,Smartphone,Electronics,2,33379,66758,New,Debit Card
+89,2026-04-17 12:10:02,Bangalore,Laptop,Electronics,2,48357,96714,Returning,Debit Card
+90,2026-04-17 12:10:32,Mumbai,Backpack,Fashion,1,2858,2858,Returning,Cash
+91,2026-04-17 12:11:02,Chennai,Smartphone,Electronics,2,41482,82964,New,Cash
+92,2026-04-17 12:11:32,Bangalore,Headphones,Electronics,2,1223,2446,New,Debit Card
+93,2026-04-17 12:12:02,Bangalore,Shoes,Fashion,3,5012,15036,Returning,Cash
+94,2026-04-17 12:12:32,Bangalore,Smartphone,Electronics,3,29195,87585,New,Cash
+95,2026-04-17 12:13:02,Hyderabad,Headphones,Electronics,3,2393,7179,New,Debit Card
+96,2026-04-17 12:13:32,Chennai,Smartphone,Electronics,3,40283,120849,Returning,Debit Card
+97,2026-04-17 12:14:02,Chennai,Backpack,Fashion,3,3971,11913,New,Cash
+98,2026-04-17 12:14:32,Delhi,Laptop,Electronics,1,60068,60068,New,Cash
+99,2026-04-17 12:15:02,Chennai,Backpack,Fashion,2,1673,3346,Returning,UPI
+100,2026-04-17 12:15:32,Bangalore,Laptop,Electronics,1,81660,81660,New,Cash
+101,2026-04-17 12:16:03,Hyderabad,Headphones,Electronics,2,1140,2280,New,Debit Card
